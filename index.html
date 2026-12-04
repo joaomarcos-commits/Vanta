@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09080f">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="A VANTA é um marketplace conceitual de hypercars extraordinários. Descubra máquinas excepcionais de fabricantes do mundo todo.">
+  <title>VANTA — Além do Comum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="store.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="home.js"></script>
+</head>
+<body data-page="home" data-root="./">
+  <div id="site-header"></div>
+  <main>
+    <section class="hero hero-home">
+      <div class="hero-media">
+        <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=88">
+          <source src="https://videos.pexels.com/video-files/3129671/3129671-hd_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-image-fallback"></div>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow reveal"><span class="eyebrow-dot"></span> MARKETPLACE DE HYPERCARS DE TÓQUIO <span class="jp">東京</span></p>
+        <h1 class="hero-title reveal">ALÉM<br>DO <em>COMUM.</em></h1>
+        <div class="hero-description-row reveal">
+          <p>Um destino selecionado para máquinas extraordinárias<br class="desktop-only"> da engenharia automotiva.</p>
+          <a class="round-link" href="collection.html"><span>EXPLORAR<br>COLEÇÃO</span><b>↗</b></a>
+        </div>
+      </div>
+      <div class="hero-bottomline wrap"><span>01 / 08 — A EXPERIÊNCIA VANTA</span><a href="#featured">ROLE PARA DESCOBRIR <b>↓</b></a><span class="hero-coordinate">TÓQUIO, JAPÃO · 35° 40' 41.7" N / 139° 45'  (...)</span></div>
+      <div class="hero-side-note">DESEMPENHO · DESIGN · CULTURA</div>
+    </section>
+
+    <section class="intro-section section-pad" id="featured">
+      <div class="section-label"><span>01 — A VISÃO VANTA</span><span class="jp muted">DE TÓQUIO PARA O MUNDO</span></div>
+      <div class="intro-grid">
+        <h2 class="display reveal">NÃO É SÓ<br>VELOCIDADE. <span>É EXTRAORDINÁRIO.</span></h2>
+        <div class="intro-copy reveal">
+          <p>Algumas máquinas foram feitas para acelerar. Outras, para levar a engenharia além. A VANTA reúne hypercars extraordinários em um único destino cuidadosamente selecionado.</p>
+          <a class="text-link" href="about.html">DESCUBRA NOSSO UNIVERSO <span>↗</span></a>
+        </div>
+      </div>
+      <div class="intro-stats reveal">
+        <div><strong data-count="08">08</strong><span>MÁQUINAS SELECIONADAS</span></div>
+        <div><strong data-count="06">06</strong><span>FABRICANTES ICÔNICOS</span></div>
+        <div><strong>01</strong><span>DESTINATION</span></div>
+      </div>
+    </section>
+
+    <section class="featured-section section-pad">
+      <div class="section-label"><span>02 — MÁQUINAS EM DESTAQUE</span><span>A COLEÇÃO / 001—003</span></div>
+      <div class="section-heading">
+        <h2 class="display">A <em>COLEÇÃO.</em></h2>
+        <a class="text-link" href="collection.html">VER TODOS OS VEÍCULOS <span>↗</span></a>
+      </div>
+      <div class="vehicle-grid vehicle-grid-home" id="homeFeatured">
+        <div class="loading-state">SELECIONANDO A COLEÇÃO...</div>
+      </div>
+    </section>
+
+    <section class="manifesto-section">
+      <div class="manifesto-bg"></div>
+      <div class="manifesto-content wrap reveal">
+        <p class="eyebrow">03 — ENGENHARIA QUE INSPIRA</p>
+        <h2 class="display">O FUTURO<br>NÃO <em>ESPERA.</em></h2>
+        <p>Descubra o design, a engenharia e a ambição por trás de máquinas extraordinárias. Um destino. Um universo de desempenho.</p>
+        <a class="button button-primary" href="collection.html">ENTRE NA COLEÇÃO <span>↗</span></a>
+      </div>
+      <span class="manifesto-jp" aria-hidden="true">無限</span>
+    </section>
+
+    <section class="categories-section section-pad">
+      <div class="section-label"><span>04 — EXPLORAR POR IDENTIDADE</span><span>TRÊS UNIVERSOS. UM DESTINO.</span></div>
+      <div class="category-rows">
+        <a class="category-row" href="collection.html?category=japanese"><span class="category-index">01</span><h3>VISÃO <em>JAPONESA.</em></h3><span class="category-jp">日本</span><b>↗</b></a>
+        <a class="category-row" href="collection.html?category=european"><span class="category-index">02</span><h3>ENGENHARIA <em>EUROPEIA.</em></h3><span class="category-jp">欧州</span><b>↗</b></a>
+        <a class="category-row" href="collection.html?category=track"><span class="category-index">03</span><h3>FEITOS PARA A <em>PISTA.</em></h3><span class="category-jp">競技</span><b>↗</b></a>
+      </div>
+    </section>
+
+    <section class="quote-section section-pad">
+      <div class="quote-mark">“</div>
+      <blockquote class="reveal">ENGENHARIA É A ARTE DE FAZER<br>O IMPOSSÍVEL PARECER <em>INEVITÁVEL.</em></blockquote>
+      <span class="quote-credit">A VISÃO VANTA / 2026</span>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

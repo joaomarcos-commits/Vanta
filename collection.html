@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09080f">
+<title>Coleção — VANTA</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="store.js"></script><script defer src="app.js"></script><script defer src="collection.js"></script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head><body data-page="collection" data-root="./"><div id="site-header"></div><main>
+<section class="page-hero compact-hero"><div class="page-hero-art collection-art"></div><div class="wrap page-hero-content"><p class="eyebrow">VANTA / 02 — O ACERVO</p><h1 class="display">A <em>COLEÇÃO.</em></h1><p>Máquinas excepcionais, cuidadosamente selecionadas.<br>Explore o universo automotivo da VANTA.</p></div><span class="page-hero-index">001 — 008 / VEÍCULOS SELECIONADOS</span></section>
+<section class="section-pad collection-section">
+  <div class="collection-top"><div><p class="eyebrow">ENCONTRE SUA MÁQUINA</p><h2 class="display small-display">O TIPO CERTO<br>DE <em>OBSESSÃO.</em></h2></div><div class="result-count" id="resultCount">08 VEÍCULOS</div></div>
+  <div class="filter-panel">
+    <label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="Busque por modelo ou fabricante..." autocomplete="off"></label>
+    <label class="filter-control"><span>CATEGORIA</span><select id="categoryFilter"><option value="all">Todas as categorias</option><option value="japanese">Visão japonesa</option><option value="european">Engenharia europeia</option><option value="track">Feitos para a pista</option></select></label>
+    <label class="filter-control"><span>FABRICANTE</span><select id="manufacturerFilter"><option value="all">Todos os fabricantes</option></select></label>
+    <label class="filter-control"><span>ORDENAR POR</span><select id="sortFilter"><option value="featured">Destaques</option><option value="price-low">Menor preço</option><option value="price-high">Maior preço</option><option value="power">Maior potência</option><option value="name">Nome: A a Z</option></select></label>
+  </div>
+  <div class="active-filters"><span id="filterSummary">EXIBINDO TODAS AS MÁQUINAS</span><button class="clear-filters" id="clearFilters">LIMPAR FILTROS ↺</button></div>
+  <div class="vehicle-grid collection-grid" id="collectionGrid"></div>
+  <div class="empty-state hidden" id="emptyState"><span class="empty-symbol">∅</span><h3>NENHUMA MÁQUINA ENCONTRADA.</h3><p>Tente outra busca ou limpe os filtros.</p><button class="button button-outline" id="emptyReset">REINICIAR COLEÇÃO</button></div>
+  <p class="disclaimer">Todos os anúncios, preços e especificações são demonstrativos. A VANTA é um marketplace conceitual fictício.</p>
+</section>
+</main><div id="site-footer"></div></body></html>
