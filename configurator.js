@@ -50,10 +50,12 @@ document.addEventListener("DOMContentLoaded", () => {
     scene.background = new THREE.Color("#100c18");
     scene.fog = new THREE.Fog("#100c18", 8, 22);
     camera = new THREE.PerspectiveCamera(38, mount.clientWidth / Math.max(1,mount.clientHeight), .1, 100);
-    camera.position.set(5.8,3.3,7.8);
+    camera.position.set(5.0,2.65,6.2);
+    camera.lookAt(0,-0.04,0);
+    camera.updateProjectionMatrix();
     renderer = new THREE.WebGLRenderer({antialias:true,alpha:true});
     renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
-    renderer.setSize(mount.clientWidth,mount.clientHeight);
+    renderer.setSize(Math.max(1,mount.clientWidth),Math.max(1,mount.clientHeight));
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -67,7 +69,9 @@ document.addEventListener("DOMContentLoaded", () => {
     floor.rotation.x=-Math.PI/2; floor.position.y=-.82; floor.receiveShadow=true; scene.add(floor);
     const grid = new THREE.GridHelper(30,60,"#4e2a6e","#26202f"); grid.position.y=-.81; grid.material.transparent=true; grid.material.opacity=.23; scene.add(grid);
 
-    carGroup = new THREE.Group(); scene.add(carGroup);
+    carGroup = new THREE.Group();
+    carGroup.scale.setScalar(1.12);
+    scene.add(carGroup);
     bodyMaterial = new THREE.MeshStandardMaterial({color:state.body,metalness:.35,roughness:.42});
     const glassMaterial = new THREE.MeshPhysicalMaterial({color:"#151b29",metalness:.65,roughness:.12,transparent:true,opacity:.94});
     const carbonMaterial = new THREE.MeshStandardMaterial({color:"#090a0f",metalness:.45,roughness:.4});
@@ -104,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
     renderer.domElement.addEventListener("pointermove",e=>{if(!pointerDown)return;const dx=e.clientX-lastX;const dy=e.clientY-lastY;carGroup.rotation.y+=dx*.008;carGroup.rotation.x=Math.max(-.25,Math.min(.25,carGroup.rotation.x+dy*.003));lastX=e.clientX;lastY=e.clientY;});
     renderer.domElement.addEventListener("pointerup",()=>{pointerDown=false;});
     renderer.domElement.addEventListener("wheel",e=>{camera.position.z=Math.max(5,Math.min(12,camera.position.z+e.deltaY*.004));});
-    function resize(){if(!mount.clientWidth)return;camera.aspect=mount.clientWidth/mount.clientHeight;camera.updateProjectionMatrix();renderer.setSize(mount.clientWidth,mount.clientHeight);}
+    function resize(){if(!mount.clientWidth)return;camera.aspect=mount.clientWidth/mount.clientHeight;camera.updateProjectionMatrix();renderer.setSize(Math.max(1,mount.clientWidth),Math.max(1,mount.clientHeight));}
     window.addEventListener("resize",resize);
     const clock=new THREE.Clock();
     function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();if(autoRotate)carGroup.rotation.y=-.32+Math.sin(t*.18)*.12;renderer.render(scene,camera);}
